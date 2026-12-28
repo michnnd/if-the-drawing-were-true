@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "images/moon_01.png",
+  "title": "Lunar-Phase-Diagram-ms.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar-Phase-Diagram-ms.png",
+  "author": "Jiaminglimjm",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "kind": "moon",
+  "w": 500,
+  "h": 500,
+  "a": {
+   "x": 248.9,
+   "y": 250.0,
+   "r": 59.35
+  },
+  "b": {
+   "x": 249.0,
+   "y": 32.0,
+   "r": 17.36
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.67,
+  "times_too_close": 16.42,
+  "size_ratio": 0.293,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar phases diagram",
+  "search_rank": 1
+ },
+ {
+  "file": "images/moon_02.png",
+  "title": "Phases-of-the-moon-diagram.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Phases-of-the-moon-diagram.svg",
+  "author": "File:Mond Grafik.svg : Horst Frank (JPG), Nethac DIU (SVG) File:Mond Phasen.svg : Pamplelune derivative work: MikeRun",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 917,
+  "a": {
+   "x": 364.6,
+   "y": 372.9,
+   "r": 68.36
+  },
+  "b": {
+   "x": 364.6,
+   "y": 82.8,
+   "r": 41.42
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 4.24,
+  "times_too_close": 14.21,
+  "size_ratio": 0.606,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar phases diagram",
+  "search_rank": 23
+ },
+ {
+  "file": "images/moon_03.png",
+  "title": "Phases of the Moon.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Phases_of_the_Moon.svg",
+  "author": "Sanu N",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 552,
+  "a": {
+   "x": 407.1,
+   "y": 431.5,
+   "r": 29.61
+  },
+  "b": {
+   "x": 436.9,
+   "y": 159.2,
+   "r": 12.15
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 9.25,
+  "times_too_close": 6.52,
+  "size_ratio": 0.41,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": "Moons drawn as an arc in the sky over the Earth; treated as an orbit",
+  "search_term": "lunar phases diagram",
+  "search_rank": 24
+ },
+ {
+  "file": "images/moon_04.png",
+  "title": "Moon phases en.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moon_phases_en.jpg",
+  "author": "Orion 8",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 400,
+  "a": {
+   "x": 126.3,
+   "y": 120.8,
+   "r": 23.61
+  },
+  "b": {
+   "x": 140.0,
+   "y": 75.6,
+   "r": 9.33
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 2.0,
+  "times_too_close": 30.14,
+  "size_ratio": 0.395,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": "Earth is drawn nine times along its orbit; the leftmost Earth and its Moon were used",
+  "search_term": "lunar phases diagram",
+  "search_rank": 26
+ },
+ {
+  "file": "images/moon_05.png",
+  "title": "Lunar phases.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_phases.jpg",
+  "author": "Václav Rosický",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 1000,
+  "h": 864,
+  "a": {
+   "x": 489.1,
+   "y": 525.4,
+   "r": 68.19
+  },
+  "b": {
+   "x": 487.8,
+   "y": 280.6,
+   "r": 33.65
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.59,
+  "times_too_close": 16.8,
+  "size_ratio": 0.493,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar phases diagram",
+  "search_rank": 30
+ },
+ {
+  "file": "images/moon_06.png",
+  "title": "Lunar eclipse diagram-gu.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_diagram-gu.svg",
+  "author": "Translated into Gujarati by User: Mrigiya",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "moon",
+  "w": 1000,
+  "h": 584,
+  "a": {
+   "x": 502.4,
+   "y": 288.9,
+   "r": 109.71
+  },
+  "b": {
+   "x": 891.7,
+   "y": 396.4,
+   "r": 30.22
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.68,
+  "times_too_close": 16.38,
+  "size_ratio": 0.275,
+  "true_size_ratio": 0.273,
+  "perspective": true,
+  "doubt": "orbit seen from the side, distance as drawn",
+  "search_term": "lunar eclipse diagram",
+  "search_rank": 2
+ },
+ {
+  "file": "images/moon_07.png",
+  "title": "Lunar eclipse diagram.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_diagram.jpg",
+  "author": "ESA/Hubble, M. Kornmesser",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 580,
+  "a": {
+   "x": 666.5,
+   "y": 289.8,
+   "r": 48.83
+  },
+  "b": {
+   "x": 787.2,
+   "y": 290.9,
+   "r": 14.49
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 2.47,
+  "times_too_close": 24.39,
+  "size_ratio": 0.297,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar eclipse diagram",
+  "search_rank": 20
+ },
+ {
+  "file": "images/moon_08.png",
+  "title": "Lunar Eclipse diagram.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_Eclipse_diagram.svg",
+  "author": "User:Webaware",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 1000,
+  "h": 184,
+  "a": {
+   "x": 481.8,
+   "y": 93.1,
+   "r": 47.03
+  },
+  "b": {
+   "x": 774.1,
+   "y": 92.6,
+   "r": 21.96
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 6.22,
+  "times_too_close": 9.7,
+  "size_ratio": 0.467,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar eclipse diagram",
+  "search_rank": 34
+ },
+ {
+  "file": "images/moon_09.png",
+  "title": "Lunar eclipse-et.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse-et.svg",
+  "author": "Geonarva (translation)",
+  "licence": "CC BY 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 1764,
+  "a": {
+   "x": 516.9,
+   "y": 931.9,
+   "r": 101.39
+  },
+  "b": {
+   "x": 515.2,
+   "y": 1311.8,
+   "r": 41.08
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.75,
+  "times_too_close": 16.09,
+  "size_ratio": 0.405,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar eclipse diagram",
+  "search_rank": 49
+ },
+ {
+  "file": "images/moon_10.png",
+  "title": "Lunar eclipse ESA521431.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_ESA521431.png",
+  "author": "European Space Agency",
+  "licence": "CC BY-SA 3.0 igo",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "kind": "moon",
+  "w": 1000,
+  "h": 562,
+  "a": {
+   "x": 536.3,
+   "y": 316.8,
+   "r": 55.49
+  },
+  "b": {
+   "x": 651.3,
+   "y": 317.6,
+   "r": 16.52
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 2.07,
+  "times_too_close": 29.1,
+  "size_ratio": 0.298,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar eclipse diagram",
+  "search_rank": 50
+ },
+ {
+  "file": "images/moon_11.png",
+  "title": "Total Solar Eclipse Graphics En 01.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_Graphics_En_01.svg",
+  "author": "Sanu N",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 510,
+  "a": {
+   "x": 849.1,
+   "y": 287.9,
+   "r": 69.75
+  },
+  "b": {
+   "x": 740.8,
+   "y": 287.4,
+   "r": 16.17
+  },
+  "scale_note": "in the picture: \"(Not in scale)\"",
+  "d_over_earth_radius": 1.55,
+  "times_too_close": 38.84,
+  "size_ratio": 0.232,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "solar eclipse diagram",
+  "search_rank": 2
+ },
+ {
+  "file": "images/moon_12.png",
+  "title": "Solar eclipse diagram Tamil.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_diagram_Tamil.svg",
+  "author": "Pavanamoorthy",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 750,
+  "a": {
+   "x": 843.9,
+   "y": 418.7,
+   "r": 72.41
+  },
+  "b": {
+   "x": 556.3,
+   "y": 418.7,
+   "r": 40.57
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.97,
+  "times_too_close": 15.18,
+  "size_ratio": 0.56,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "solar eclipse diagram",
+  "search_rank": 3
+ },
+ {
+  "file": "images/moon_13.png",
+  "title": "Solar eclipse 3.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_3.svg",
+  "author": "MesserWoland",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 1276,
+  "a": {
+   "x": 587.5,
+   "y": 246.8,
+   "r": 22.71
+  },
+  "b": {
+   "x": 362.2,
+   "y": 247.4,
+   "r": 15.2
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 9.92,
+  "times_too_close": 6.08,
+  "size_ratio": 0.669,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "solar eclipse diagram",
+  "search_rank": 4
+ },
+ {
+  "file": "images/moon_14.png",
+  "title": "Total solar eclipse diagram.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Total_solar_eclipse_diagram.jpg",
+  "author": "ESO/P. Horálek, M. Druckmüller, P. Aniol, Z. Hoder, S. Habbal, M. Kornmesser",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 452,
+  "a": {
+   "x": 817.9,
+   "y": 254.7,
+   "r": 68.55
+  },
+  "b": {
+   "x": 716.8,
+   "y": 254.7,
+   "r": 15.8
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 1.47,
+  "times_too_close": 40.89,
+  "size_ratio": 0.23,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": "night half of the Earth is almost invisible; circle fitted to the day half",
+  "search_term": "solar eclipse diagram",
+  "search_rank": 9
+ },
+ {
+  "file": "images/moon_15.png",
+  "title": "Solar Eclipse diagram.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Solar_Eclipse_diagram.svg",
+  "author": "User:Webaware",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 1000,
+  "h": 224,
+  "a": {
+   "x": 938.7,
+   "y": 110.0,
+   "r": 57.38
+  },
+  "b": {
+   "x": 641.7,
+   "y": 110.5,
+   "r": 26.81
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 5.18,
+  "times_too_close": 11.65,
+  "size_ratio": 0.467,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "solar eclipse diagram",
+  "search_rank": 12
+ },
+ {
+  "file": "images/moon_16.png",
+  "title": "High tide sun moon same side beginning.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:High_tide_sun_moon_same_side_beginning.png",
+  "author": "Lookang many thanks to author of original simulation = Todd Timberlake author of Easy Java Simulation = Francisco Esquembre",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 750,
+  "a": {
+   "x": 564.7,
+   "y": 366.6,
+   "r": 97.84
+  },
+  "b": {
+   "x": 813.9,
+   "y": 365.2,
+   "r": 49.79
+  },
+  "scale_note": "in the picture: \"Not to Scale\"",
+  "d_over_earth_radius": 2.55,
+  "times_too_close": 23.67,
+  "size_ratio": 0.509,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "tides moon diagram",
+  "search_rank": 1
+ },
+ {
+  "file": "images/moon_17.png",
+  "title": "FMIB 49248 How the Moon Causes Tides.jpeg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:FMIB_49248_How_the_Moon_Causes_Tides.jpeg",
+  "author": "Alpheus Hyatt Verrill",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 727,
+  "h": 719,
+  "a": {
+   "x": 205.0,
+   "y": 152.5,
+   "r": 128.03
+  },
+  "b": {
+   "x": 590.8,
+   "y": 152.6,
+   "r": 66.07
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.01,
+  "times_too_close": 20.01,
+  "size_ratio": 0.516,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "tides moon diagram",
+  "search_rank": 3
+ },
+ {
+  "file": "images/moon_18.png",
+  "title": "How tides are created.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:How_tides_are_created.jpg",
+  "author": "User:Club Yachting",
+  "licence": "CC BY 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0",
+  "kind": "moon",
+  "w": 500,
+  "h": 618,
+  "a": {
+   "x": 235.0,
+   "y": 66.1,
+   "r": 22.59
+  },
+  "b": {
+   "x": 298.9,
+   "y": 63.4,
+   "r": 13.5
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 2.83,
+  "times_too_close": 21.3,
+  "size_ratio": 0.598,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": "Earth measured as the orange disc labelled Earth, without the pale ring around it; with the ring times_too_close would be about 24 percent higher",
+  "search_term": "tides moon diagram",
+  "search_rank": 7
+ },
+ {
+  "file": "images/moon_19.png",
+  "title": "Tide moon gravity differential.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tide_moon_gravity_differential.png",
+  "author": "not stated on the file page",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "kind": "moon",
+  "w": 500,
+  "h": 339,
+  "a": {
+   "x": 145.4,
+   "y": 102.3,
+   "r": 75.58
+  },
+  "b": {
+   "x": 407.8,
+   "y": 97.5,
+   "r": 25.59
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.47,
+  "times_too_close": 17.37,
+  "size_ratio": 0.339,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": "Earth drawn as two concentric circles; the outer one was used. With the inner one times_too_close would be about a third lower. No author on the file page",
+  "search_term": "tides moon diagram",
+  "search_rank": 9
+ },
+ {
+  "file": "images/moon_20.png",
+  "title": "Tide diagram.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tide_diagram.png",
+  "author": "No machine-readable author provided. Jomegat assumed (based on copyright claims).",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "kind": "moon",
+  "w": 500,
+  "h": 334,
+  "a": {
+   "x": 164.3,
+   "y": 159.4,
+   "r": 49.38
+  },
+  "b": {
+   "x": 461.9,
+   "y": 151.4,
+   "r": 13.2
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 6.03,
+  "times_too_close": 10.0,
+  "size_ratio": 0.267,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "tides moon diagram",
+  "search_rank": 14
+ },
+ {
+  "file": "images/moon_21.png",
+  "title": "Moon Orbit (PSF).png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moon_Orbit_(PSF).png",
+  "author": "Pearson Scott Foresman",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 1000,
+  "h": 942,
+  "a": {
+   "x": 505.4,
+   "y": 470.4,
+   "r": 91.39
+  },
+  "b": {
+   "x": 503.2,
+   "y": 120.9,
+   "r": 61.34
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.82,
+  "times_too_close": 15.77,
+  "size_ratio": 0.671,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "moon orbit diagram",
+  "search_rank": 4
+ },
+ {
+  "file": "images/moon_22.png",
+  "title": "Moon Orbit.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moon_Orbit.png",
+  "author": "Sanu N",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 439,
+  "a": {
+   "x": 334.6,
+   "y": 190.4,
+   "r": 21.65
+  },
+  "b": {
+   "x": 59.8,
+   "y": 189.8,
+   "r": 11.84
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 12.69,
+  "times_too_close": 4.75,
+  "size_ratio": 0.547,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "moon orbit diagram",
+  "search_rank": 5
+ },
+ {
+  "file": "images/moon_23.png",
+  "title": "Lunar Orbit and Orientation with respect to the Ecliptic.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_Orbit_and_Orientation_with_respect_to_the_Ecliptic.svg",
+  "author": "Peter Sobchak",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "moon",
+  "w": 1000,
+  "h": 512,
+  "a": {
+   "x": 208.1,
+   "y": 259.3,
+   "r": 117.58
+  },
+  "b": {
+   "x": 836.1,
+   "y": 203.0,
+   "r": 32.63
+  },
+  "scale_note": "in the picture: sizes and angles to scale, distance not to scale",
+  "d_over_earth_radius": 5.36,
+  "times_too_close": 11.24,
+  "size_ratio": 0.278,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "moon orbit diagram",
+  "search_rank": 6
+ },
+ {
+  "file": "images/moon_24.png",
+  "title": "Moon Phase and Libration, 2026 (SVS5587 - orbit).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moon_Phase_and_Libration,_2026_(SVS5587_-_orbit).jpg",
+  "author": "NASA's Scientific Visualization Studio - USRA/Ernie Wright, NASA/GSFC/Noah Petro, eMITS/James Tralie",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 960,
+  "h": 960,
+  "a": {
+   "x": 480.1,
+   "y": 480.2,
+   "r": 64.8
+  },
+  "b": {
+   "x": 628.3,
+   "y": 141.7,
+   "r": 17.8
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 5.7,
+  "times_too_close": 10.57,
+  "size_ratio": 0.275,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "moon orbit diagram",
+  "search_rank": 8
+ },
+ {
+  "file": "images/moon_25.png",
+  "title": "Moon perturbation diagram.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moon_perturbation_diagram.svg",
+  "author": "Vectorised by User:Sushant savla from the work by Tfr000 ( talk )",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 518,
+  "a": {
+   "x": 251.9,
+   "y": 262.3,
+   "r": 40.27
+  },
+  "b": {
+   "x": 99.4,
+   "y": 88.1,
+   "r": 21.49
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 5.75,
+  "times_too_close": 10.49,
+  "size_ratio": 0.534,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "moon orbit diagram",
+  "search_rank": 9
+ },
+ {
+  "file": "images/moon_26.png",
+  "title": "Earth-Moon system to scale vertical.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Earth-Moon_system_to_scale_vertical.jpg",
+  "author": "Pablo Carlos Budassi",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 960,
+  "h": 10154,
+  "a": {
+   "x": 478.8,
+   "y": 355.3,
+   "r": 154.04
+  },
+  "b": {
+   "x": 476.5,
+   "y": 9465.5,
+   "r": 41.28
+  },
+  "scale_note": "to scale (file title)",
+  "d_over_earth_radius": 59.14,
+  "times_too_close": 1.02,
+  "size_ratio": 0.268,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": "Moon drawn at minimum, mean and maximum distance on one line; the highlighted mean one was used",
+  "search_term": "earth moon system diagram",
+  "search_rank": 2
+ },
+ {
+  "file": "images/moon_27.png",
+  "title": "Earth moon to scale.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Earth_moon_to_scale.png",
+  "author": "Pablo Carlos Budassi",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "moon",
+  "w": 1000,
+  "h": 50,
+  "a": {
+   "x": 25.6,
+   "y": 24.4,
+   "r": 16.27
+  },
+  "b": {
+   "x": 987.1,
+   "y": 23.9,
+   "r": 5.25
+  },
+  "scale_note": "to scale (file title and description)",
+  "d_over_earth_radius": 59.1,
+  "times_too_close": 1.02,
+  "size_ratio": 0.323,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "earth moon system diagram",
+  "search_rank": 3
+ },
+ {
+  "file": "images/moon_28.png",
+  "title": "Earth-Moon-RU.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Earth-Moon-RU.png",
+  "author": "Earth-image from NASA ; arrangement by brews_ohare derivative work: Orca2014",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 500,
+  "h": 317,
+  "a": {
+   "x": 168.4,
+   "y": 132.8,
+   "r": 59.03
+  },
+  "b": {
+   "x": 370.7,
+   "y": 116.7,
+   "r": 22.52
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.44,
+  "times_too_close": 17.54,
+  "size_ratio": 0.382,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "earth moon system diagram",
+  "search_rank": 4
+ },
+ {
+  "file": "images/moon_29.png",
+  "title": "Earth moon.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Earth_moon.png",
+  "author": "Hemant Sapkale 456",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 192,
+  "a": {
+   "x": 983.1,
+   "y": 101.1,
+   "r": 15.82
+  },
+  "b": {
+   "x": 5.4,
+   "y": 97.3,
+   "r": 4.5
+  },
+  "scale_note": "claims true sizes and \"exact distance\" (description)",
+  "d_over_earth_radius": 61.8,
+  "times_too_close": 0.98,
+  "size_ratio": 0.284,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "earth moon system diagram",
+  "search_rank": 10
+ },
+ {
+  "file": "images/moon_30.png",
+  "title": "Earth-moon-field.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Earth-moon-field.svg",
+  "author": "MikeRun",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "moon",
+  "w": 1000,
+  "h": 656,
+  "a": {
+   "x": 690.5,
+   "y": 333.6,
+   "r": 42.35
+  },
+  "b": {
+   "x": 210.2,
+   "y": 333.2,
+   "r": 13.4
+  },
+  "scale_note": "\"not true to scale\" (description)",
+  "d_over_earth_radius": 11.34,
+  "times_too_close": 5.32,
+  "size_ratio": 0.316,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "earth moon system diagram",
+  "search_rank": 11
+ },
+ {
+  "file": "images/sun_01.png",
+  "title": "Seasons ml.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Seasons_ml.svg",
+  "author": "Translated to Malayalam by User:Abhijith Sheheer",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "sun",
+  "w": 1000,
+  "h": 638,
+  "a": {
+   "x": 214.8,
+   "y": 314.7,
+   "r": 151.88
+  },
+  "b": {
+   "x": 813.5,
+   "y": 318.8,
+   "r": 186.25
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.94,
+  "times_too_close": 5956.59,
+  "size_ratio": 1.226,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "seasons earth sun diagram",
+  "search_rank": 1
+ },
+ {
+  "file": "images/sun_02.png",
+  "title": "Seasonal Illumination Diagram.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Seasonal_Illumination_Diagram.png",
+  "author": "NASA",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "sun",
+  "w": 960,
+  "h": 960,
+  "a": {
+   "x": 472.0,
+   "y": 136.1,
+   "r": 76.0
+  },
+  "b": {
+   "x": 479.3,
+   "y": 507.0,
+   "r": 32.62
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 4.88,
+  "times_too_close": 4810.49,
+  "size_ratio": 0.429,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "seasons earth sun diagram",
+  "search_rank": 4
+ },
+ {
+  "file": "images/sun_03.png",
+  "title": "ChangingSeasons NH 01.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:ChangingSeasons_NH_01.png",
+  "author": "NOAA Office of Education",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "sun",
+  "w": 1000,
+  "h": 648,
+  "a": {
+   "x": 500.2,
+   "y": 168.1,
+   "r": 24.55
+  },
+  "b": {
+   "x": 500.1,
+   "y": 322.1,
+   "r": 25.96
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 6.27,
+  "times_too_close": 3743.24,
+  "size_ratio": 1.057,
+  "true_size_ratio": 109.2,
+  "perspective": true,
+  "doubt": "Sun measured as the inner disc, without the star-shaped rays",
+  "search_term": "seasons earth sun diagram",
+  "search_rank": 6
+ },
+ {
+  "file": "images/sun_04.png",
+  "title": "Orbital relations of the Solstice, Equinox & Intervening Seasons.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Orbital_relations_of_the_Solstice,_Equinox_%26_Intervening_Seasons.svg",
+  "author": "Colivine",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "sun",
+  "w": 1000,
+  "h": 478,
+  "a": {
+   "x": 503.9,
+   "y": 144.6,
+   "r": 19.74
+  },
+  "b": {
+   "x": 504.1,
+   "y": 227.3,
+   "r": 27.33
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 4.19,
+  "times_too_close": 5604.76,
+  "size_ratio": 1.384,
+  "true_size_ratio": 109.2,
+  "perspective": true,
+  "doubt": null,
+  "search_term": "seasons earth sun diagram",
+  "search_rank": 8
+ },
+ {
+  "file": "images/sun_05.png",
+  "title": "Astronomy; a diagram of the Earth's orbit around the Sun in Wellcome V0025017.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Astronomy;_a_diagram_of_the_Earth%27s_orbit_around_the_Sun_in_Wellcome_V0025017.jpg",
+  "author": "John Emslie",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "kind": "sun",
+  "w": 1000,
+  "h": 770,
+  "a": {
+   "x": 501.7,
+   "y": 208.2,
+   "r": 77.13
+  },
+  "b": {
+   "x": 500.5,
+   "y": 361.1,
+   "r": 36.1
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 1.98,
+  "times_too_close": 11844.56,
+  "size_ratio": 0.468,
+  "true_size_ratio": 109.2,
+  "perspective": true,
+  "doubt": null,
+  "search_term": "earth orbit sun diagram",
+  "search_rank": 3
+ },
+ {
+  "file": "images/sun_06.png",
+  "title": "Motion of Sun, Earth and Moon around the Milky Way.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Motion_of_Sun,_Earth_and_Moon_around_the_Milky_Way.jpg",
+  "author": "Jim slater307",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "sun",
+  "w": 1000,
+  "h": 750,
+  "a": {
+   "x": 708.1,
+   "y": 163.2,
+   "r": 9.1
+  },
+  "b": {
+   "x": 581.8,
+   "y": 391.5,
+   "r": 28.74
+  },
+  "scale_note": "in the picture: \"Diagram not to scale\"",
+  "d_over_earth_radius": 28.67,
+  "times_too_close": 818.98,
+  "size_ratio": 3.158,
+  "true_size_ratio": 109.2,
+  "perspective": true,
+  "doubt": null,
+  "search_term": "earth orbit sun diagram",
+  "search_rank": 4
+ },
+ {
+  "file": "images/sun_07.png",
+  "title": "Earth sun distance fixed.svg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Earth_sun_distance_fixed.svg",
+  "author": "Maxmath12",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "sun",
+  "w": 1000,
+  "h": 936,
+  "a": {
+   "x": 982.0,
+   "y": 477.4,
+   "r": 17.6
+  },
+  "b": {
+   "x": 469.2,
+   "y": 474.8,
+   "r": 95.2
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 29.14,
+  "times_too_close": 805.89,
+  "size_ratio": 5.409,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "earth orbit sun diagram",
+  "search_rank": 5
+ },
+ {
+  "file": "images/sun_08.png",
+  "title": "Rotation of an earth around the sun in its orbit.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Rotation_of_an_earth_around_the_sun_in_its_orbit.jpg",
+  "author": "Eclectic Eccentric Kamikaze",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "kind": "sun",
+  "w": 1000,
+  "h": 750,
+  "a": {
+   "x": 541.9,
+   "y": 66.9,
+   "r": 42.5
+  },
+  "b": {
+   "x": 537.3,
+   "y": 338.4,
+   "r": 46.3
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 6.39,
+  "times_too_close": 3675.14,
+  "size_ratio": 1.089,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": "hand sketch with uneven outlines (radius good to about 10 percent); Sun not labelled, identified from the title",
+  "search_term": "earth orbit sun diagram",
+  "search_rank": 22
+ },
+ {
+  "file": "images/sun_09.png",
+  "title": "Eclipse diagram not to scale.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Eclipse_diagram_not_to_scale.png",
+  "author": "The original uploader was Theresa knott at English Wikibooks .",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "kind": "sun",
+  "w": 500,
+  "h": 179,
+  "a": {
+   "x": 38.6,
+   "y": 82.5,
+   "r": 33.9
+  },
+  "b": {
+   "x": 450.8,
+   "y": 82.0,
+   "r": 47.82
+  },
+  "scale_note": "not to scale (file title)",
+  "d_over_earth_radius": 12.16,
+  "times_too_close": 1931.11,
+  "size_ratio": 1.411,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "sun earth eclipse diagram",
+  "search_rank": 2
+ },
+ {
+  "file": "images/sun_10.png",
+  "title": "Total solar eclipse ESA521432.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Total_solar_eclipse_ESA521432.png",
+  "author": "European Space Agency",
+  "licence": "CC BY-SA 3.0 igo",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "kind": "sun",
+  "w": 1000,
+  "h": 562,
+  "a": {
+   "x": 800.3,
+   "y": 323.5,
+   "r": 71.09
+  },
+  "b": {
+   "x": 188.7,
+   "y": 322.4,
+   "r": 96.04
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 8.6,
+  "times_too_close": 2729.34,
+  "size_ratio": 1.351,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "sun earth eclipse diagram",
+  "search_rank": 4
+ },
+ {
+  "file": "images/sun_11.png",
+  "title": "Partial solar eclipse ESA521434.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Partial_solar_eclipse_ESA521434.png",
+  "author": "European Space Agency",
+  "licence": "CC BY-SA 3.0 igo",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "kind": "sun",
+  "w": 1000,
+  "h": 562,
+  "a": {
+   "x": 768.6,
+   "y": 323.6,
+   "r": 70.63
+  },
+  "b": {
+   "x": 189.6,
+   "y": 321.1,
+   "r": 95.19
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 8.2,
+  "times_too_close": 2864.33,
+  "size_ratio": 1.348,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "sun earth eclipse diagram",
+  "search_rank": 5
+ },
+ {
+  "file": "images/sun_12.png",
+  "title": "Solar eclipse ESA521416.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_ESA521416.png",
+  "author": "European Space Agency",
+  "licence": "CC BY-SA 3.0 igo",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "kind": "sun",
+  "w": 1000,
+  "h": 562,
+  "a": {
+   "x": 684.4,
+   "y": 320.3,
+   "r": 88.18
+  },
+  "b": {
+   "x": 290.4,
+   "y": 321.8,
+   "r": 64.97
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 4.47,
+  "times_too_close": 5255.18,
+  "size_ratio": 0.737,
+  "true_size_ratio": 109.2,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "sun earth eclipse diagram",
+  "search_rank": 7
+ }
+]

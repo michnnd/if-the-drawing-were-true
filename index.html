@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>If the Drawing Were True</title>
+<meta name="description" content="Draw the Earth and the Moon. Then stand in the world you drew.">
+<meta property="og:title" content="If the Drawing Were True">
+<meta property="og:description" content="Draw the Earth and the Moon. Then stand in the world you drew.">
+<meta property="og:image" content="img/cover.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section id="stage" data-step="draw" aria-label="Drawing and world">
+  <canvas id="world" role="img" aria-label="A seaside town at night under the Moon your drawing describes"></canvas>
+
+  <header>
+    <h1>If the drawing were true</h1>
+    <nav aria-label="What to draw">
+      <button data-mode="moon" aria-pressed="true">Earth and Moon</button>
+      <button data-mode="sun" aria-pressed="false">Earth and Sun</button>
+    </nav>
+  </header>
+
+  <div id="draw">
+    <p id="ask" class="ask" aria-live="polite">Draw the Earth.</p>
+    <div id="sheet">
+      <canvas id="pad" aria-label="Drawing paper"></canvas>
+      <p id="padnote"></p>
+    </div>
+    <div class="row" id="drawrow">
+      <button id="go" class="main" disabled>Make it true</button>
+      <button id="swap" hidden>Swap the two</button>
+      <button id="clear">Start again</button>
+      <button id="open-gallery">Use a published diagram</button>
+    </div>
+    <details id="keys"><summary>Set it with sliders instead</summary>
+      <label><span id="kd-label">Distance of the Moon</span><input id="kd" type="range" min="0" max="1000" value="180"></label>
+      <label><span id="ks-label">Size of the Moon</span><input id="ks" type="range" min="0" max="1000" value="420"></label>
+    </details>
+  </div>
+
+  <div id="seen" hidden>
+    <div id="say"><p id="line" class="ask" aria-live="polite" tabindex="-1"></p><p id="sub" aria-live="polite"></p></div>
+    <span class="side" id="east">East</span><span class="side" id="west">West</span>
+    <span id="moontag" hidden>the Moon</span>
+    <div id="bar">
+      <figure id="thumb"><canvas id="mini" aria-hidden="true"></canvas><figcaption id="minicap"></figcaption></figure>
+      <dl id="facts"></dl>
+      <div id="ctl">
+        <div id="mix"><label for="blend"><span id="mixa">Your drawing</span><span id="mixb">The real Moon</span></label><input id="blend" type="range" min="0" max="1000" value="0" aria-label="From your drawing to the real sky"></div>
+        <div class="row">
+          <button id="where" class="main">Where does it belong?</button>
+          <button id="again">Draw again</button>
+          <button id="pause">Pause</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="truth" hidden>
+    <p id="tline" class="ask" aria-live="polite"></p>
+    <svg id="far" role="img" aria-labelledby="tline"></svg>
+    <div class="row">
+      <button id="retry" class="main">Draw it again, true this time</button>
+      <button id="back">Back to the world</button>
+    </div>
+  </div>
+
+  <div id="gallery" hidden role="dialog" aria-label="Published diagrams">
+    <p class="ask">Step inside a real diagram</p>
+    <div id="cards"></div>
+    <div class="row"><button id="close-gallery">Back to my paper</button></div>
+  </div>
+</section>
+
+<main id="notes"></main>
+<noscript><p class="ask">This page needs JavaScript to turn a drawing into a world.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<!doctype html><base href="../"><style>body{margin:0;background:#000}canvas{display:block}</style><canvas id=c></canvas>
+<script>window.__film=1</script><script type=module>
+import {createWorld} from '/js/world.js';
+document.querySelector('base')||0;
+const w=createWorld(c);w.resize(innerWidth,innerHeight);window.W=w;window.go=(m,D,s,t,n=40,dt=.1)=>{w.set(m,D,s);w.begin();w.S.t+=t;w.S.run=false;for(let i=0;i<n;i++)w.step(dt);return {water:w.S.water,ang:w.S.ang,phase:w.S.phase,dir:w.S.moonDir,temp:w.S.temp,tear:w.S.tear}};window.ready=1;
+</script>

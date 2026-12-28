@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/../shots"; ffmpeg -v error -y -start_number 0 -i u%d.png -vf "select='lt(n,6)',scale=900:506,tile=2x3" -frames:v 1 ud.jpg; ffmpeg -v error -y -start_number 6 -i u%d.png -vf "scale=390:-1,tile=6x1" -frames:v 1 um.jpg

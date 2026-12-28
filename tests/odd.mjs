@@ -1,0 +1,13 @@
+// Odd drawings: what should be refused, and what should not break.
+import {serve,launch} from './lib.mjs';import {fit,complaint} from '../js/circle.js';
+let bad=0;const ok=(n,v)=>{if(!v)bad++;console.log(v?'ok  ':'FAIL',n)};
+const ring=(r,n,part=1,x=300,y=300)=>Array.from({length:n+1},(_,i)=>({x:x+r*Math.cos(i/n*6.283*part),y:y+r*Math.sin(i/n*6.283*part)})),no=(p,t)=>complaint(p,fit(p),t);
+ok('fast circle with 5 points is accepted',!no(ring(80,5)));ok('open circle is accepted',!no(ring(80,40,.8)));ok('line is refused',no(Array.from({length:30},(_,i)=>({x:100+i*9,y:200+i*2}))));ok('half circle is refused',no(ring(80,20,.5)));ok('scribble is refused',no(Array.from({length:60},(_,i)=>({x:300+90*Math.sin(i*1.7),y:300+60*Math.cos(i*2.9)}))));ok('dot is refused as the Earth',no([{x:5,y:5}],false));ok('dot is fine as a small Moon',!no([{x:5,y:5}],true));
+const s=await serve(),b=await launch(),p=await b.newPage({viewport:{width:1000,height:760}});p.setDefaultTimeout(5000);p.on('pageerror',e=>{bad++;console.log('FAIL page error',e.message)});await p.goto(s.url);await p.waitForTimeout(700);
+const pen=async L=>{const q=await p.locator('#pad').boundingBox(),k=q.width/1000;for(const [i,o] of L.entries()){await p.mouse.move(q.x+o.x*k,q.y+o.y*k);if(!i)await p.mouse.down()}await p.mouse.up()},go=()=>p.locator('#go').isDisabled(),txt=q=>p.locator(q).innerText();
+await pen(ring(90,20));await pen(ring(40,20,1,300,300));ok('concentric circles cannot start',await go());ok('it says why: '+await txt('#ask'),/touching/.test(await txt('#ask')));
+await pen(ring(40,20,1,800,300));ok('the Moon can be redrawn',!await go());await p.click('#swap');ok('swap works',await p.evaluate(()=>APP.a.r<APP.b.r));await p.click('#swap');await p.click('#go');await p.waitForTimeout(1500);
+await p.evaluate(()=>{blend.value=990;blend.dispatchEvent(new Event('input'))});ok('slider sentence: '+await txt('#line'),!/undefined|NaN|0\.\d+ times/.test(await txt('#line')));
+await p.click('#again');await p.focus('#keys summary');await p.keyboard.press('Enter');await p.focus('#kd');await p.keyboard.press('ArrowRight');ok('sliders alone can start it',!await go());await p.focus('#go');await p.keyboard.press('Enter');await p.waitForTimeout(600);ok('keyboard focus lands on the sentence',(await p.evaluate(()=>document.activeElement.id))==='line');
+for(const [D,q] of [[1.6,.5],[62,.27],[300,.2],[4,2.5],[2.7,1.4]]){const f=await p.evaluate(([D,q])=>import('./js/words.js').then(w=>JSON.stringify([w.moonFacts(D,q),w.moonLine(D,q),w.sunFacts(D,q),w.sunLine(D,q)])),[D,q]);ok(`numbers at ${D}, ${q}`,!/NaN|Infinity|undefined|null/.test(f))}
+await b.close();s.close();console.log(bad?bad+' FAILED':'all passed');process.exit(bad?1:0);

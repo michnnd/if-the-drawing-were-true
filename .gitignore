@@ -1,0 +1,10 @@
+survey/raw/
+survey/work/
+survey/images/
+survey/contact_*.png
+shots/
+video/
+tests/judge/
+node_modules/
+SUBMISSION.md
+.DS_Store

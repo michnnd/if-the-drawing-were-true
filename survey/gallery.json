@@ -1,0 +1,201 @@
+[
+ {
+  "file": "gallery/moon_07.jpg",
+  "title": "Lunar eclipse diagram.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_diagram.jpg",
+  "author": "ESA/Hubble, M. Kornmesser",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "kind": "moon",
+  "w": 900,
+  "h": 522,
+  "a": {
+   "x": 599.85,
+   "y": 260.82,
+   "r": 43.95
+  },
+  "b": {
+   "x": 708.48,
+   "y": 261.81,
+   "r": 13.04
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 2.47,
+  "times_too_close": 24.39,
+  "size_ratio": 0.297,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "lunar eclipse diagram",
+  "search_rank": 20,
+  "source_file": "images/moon_07.png",
+  "short": "Lunar eclipse, space telescope website",
+  "star": 1
+ },
+ {
+  "file": "gallery/moon_17.jpg",
+  "title": "FMIB 49248 How the Moon Causes Tides.jpeg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:FMIB_49248_How_the_Moon_Causes_Tides.jpeg",
+  "author": "Alpheus Hyatt Verrill",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 727,
+  "h": 719,
+  "a": {
+   "x": 205.0,
+   "y": 152.5,
+   "r": 128.03
+  },
+  "b": {
+   "x": 590.8,
+   "y": 152.6,
+   "r": 66.07
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.01,
+  "times_too_close": 20.01,
+  "size_ratio": 0.516,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "tides moon diagram",
+  "search_rank": 3,
+  "source_file": "images/moon_17.png",
+  "short": "How the Moon causes tides, by hand",
+  "star": 0
+ },
+ {
+  "file": "gallery/moon_21.jpg",
+  "title": "Moon Orbit (PSF).png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moon_Orbit_(PSF).png",
+  "author": "Pearson Scott Foresman",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 900,
+  "h": 848,
+  "a": {
+   "x": 454.86,
+   "y": 423.36,
+   "r": 82.25
+  },
+  "b": {
+   "x": 452.88,
+   "y": 108.81,
+   "r": 55.21
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 3.82,
+  "times_too_close": 15.77,
+  "size_ratio": 0.671,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "moon orbit diagram",
+  "search_rank": 4,
+  "source_file": "images/moon_21.png",
+  "short": "Moon phases, textbook style",
+  "star": 0
+ },
+ {
+  "file": "gallery/moon_24.jpg",
+  "title": "Moon Phase and Libration, 2026 (SVS5587 - orbit).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moon_Phase_and_Libration,_2026_(SVS5587_-_orbit).jpg",
+  "author": "NASA's Scientific Visualization Studio - USRA/Ernie Wright, NASA/GSFC/Noah Petro, eMITS/James Tralie",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "moon",
+  "w": 900,
+  "h": 900,
+  "a": {
+   "x": 450.09,
+   "y": 450.19,
+   "r": 60.75
+  },
+  "b": {
+   "x": 589.03,
+   "y": 132.84,
+   "r": 16.69
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 5.7,
+  "times_too_close": 10.57,
+  "size_ratio": 0.275,
+  "true_size_ratio": 0.273,
+  "perspective": false,
+  "doubt": null,
+  "search_term": "moon orbit diagram",
+  "search_rank": 8,
+  "source_file": "images/moon_24.png",
+  "short": "Moon orbit, 2026",
+  "star": 0,
+  "credit_short": "NASA's Scientific Visualization Studio"
+ },
+ {
+  "file": "gallery/sun_03.jpg",
+  "title": "ChangingSeasons NH 01.png",
+  "page_url": "https://commons.wikimedia.org/wiki/File:ChangingSeasons_NH_01.png",
+  "author": "NOAA Office of Education",
+  "licence": "Public domain",
+  "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "kind": "sun",
+  "w": 900,
+  "h": 583,
+  "a": {
+   "x": 450.18,
+   "y": 151.29,
+   "r": 22.1
+  },
+  "b": {
+   "x": 450.09,
+   "y": 289.89,
+   "r": 23.36
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 6.27,
+  "times_too_close": 3743.24,
+  "size_ratio": 1.057,
+  "true_size_ratio": 109.2,
+  "perspective": true,
+  "doubt": "Sun measured as the inner disc, without the star-shaped rays",
+  "search_term": "seasons earth sun diagram",
+  "search_rank": 6,
+  "source_file": "images/sun_03.png",
+  "short": "The seasons, poster style",
+  "star": 0
+ },
+ {
+  "file": "gallery/sun_05.jpg",
+  "title": "Astronomy; a diagram of the Earth's orbit around the Sun in Wellcome V0025017.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Astronomy;_a_diagram_of_the_Earth%27s_orbit_around_the_Sun_in_Wellcome_V0025017.jpg",
+  "author": "John Emslie",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "kind": "sun",
+  "w": 900,
+  "h": 693,
+  "a": {
+   "x": 451.53,
+   "y": 187.38,
+   "r": 69.42
+  },
+  "b": {
+   "x": 450.45,
+   "y": 324.99,
+   "r": 32.49
+  },
+  "scale_note": null,
+  "d_over_earth_radius": 1.98,
+  "times_too_close": 11844.56,
+  "size_ratio": 0.468,
+  "true_size_ratio": 109.2,
+  "perspective": true,
+  "doubt": null,
+  "search_term": "earth orbit sun diagram",
+  "search_rank": 3,
+  "source_file": "images/sun_05.png",
+  "short": "The theory of the seasons, old print",
+  "star": 0
+ }
+]
