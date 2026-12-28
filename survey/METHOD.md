@@ -54,7 +54,7 @@ Which circles:
 
 | kind | diagrams | median times too close | lowest | highest | median size ratio | true size ratio | with a scale note |
 |---|---|---|---|---|---|---|---|
-| Earth and Moon | 30 | 15.5 | 0.98 | 40.89 | 0.39 | 0.273 | 7 |
+| Earth and Moon | 30 | 15.48 | 0.98 | 40.89 | 0.39 | 0.273 | 7 |
 | Sun and Earth | 12 | 3709 | 806 | 11845 | 1.29 | 109.2 | 2 |
 
 `times_too_close` = true distance in Earth radii / drawn distance in drawn Earth radii (centre to centre). True values used: Moon 60.3 Earth radii away, radius 0.273; Sun 23,481 Earth radii away, radius 109.2.

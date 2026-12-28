@@ -8,3 +8,4 @@ tests/judge/
 node_modules/
 SUBMISSION.md
 .DS_Store
+tests/judge2/

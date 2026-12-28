@@ -74,7 +74,7 @@ function enter() {
 $('#go').onclick = enter; $('#clear').onclick = clear; $('#swap').onclick = () => { [a, b] = [b, a]; ask(); paint(); };
 $('#again').onclick = $('#retry').onclick = () => { clear(); show('draw'); idle(); };
 $('#back').onclick = () => show('seen');
-$('#blend').oninput = e => { const v = facts(e.target.value / 1000); world?.morph(v.D, v.s); };
+$('#blend').oninput = e => { cur = ''; $('#sub').textContent = ''; subT = performance.now() - 2400; const v = facts(e.target.value / 1000); world?.morph(v.D, v.s); };
 $('#pause').onclick = e => { if (!world) return; world.S.run = !world.S.run; e.target.textContent = world.S.run ? 'Pause' : 'Play'; };
 document.querySelectorAll('nav button').forEach(n => n.onclick = () => { mode = n.dataset.mode; document.querySelectorAll('nav button').forEach(q => q.setAttribute('aria-pressed', q === n)); $('#kd-label').textContent = `Distance of the ${other()}`; $('#ks-label').textContent = `Size of the ${other()}`; clear(); show('draw'); idle(); });
 function idle() { if (!world) return; world.set('moon', M.K.moonD, M.K.moonR); world.begin(); }
@@ -87,7 +87,7 @@ function narrate(now) {
     const x = M.times(v.D), up = S.moonDir?.[1] > 0;
     if (blendAt < .015 && x > 1.12 && !/too close|times/.test($('#line').textContent)) list.push(`The ${source ? 'diagram' : 'drawing'} puts the Moon ${W.close(x)}.`);
     if (S.tear > .75) list.push('The dark gap in the ring is the Earth’s own shadow.', 'Inside this distance, Earth’s pull beats the pull that holds loose rock together.');
-    else if (S.tear < .1) { if (S.water > 48) list.push('The church is under water. You are on a raft.'); else if (S.water < -25) list.push('The sea has left the bay.'); if (M.month(v.D, v.s) < 23 && up) list.push('The Moon outruns the Earth’s spin, so it rises in the west.'); if (blendAt > .985) list.push('The same Moon, the same town, at the true distance.'); }
+    else if (S.tear < .1) { if (S.water > 48) list.push('The church is under water. You are on a raft.'); else if (S.water < -25) list.push('Now the sea has left the bay. It will come back.'); if (M.month(v.D, v.s) < 23 && up) list.push('The Moon outruns the Earth’s spin, so it rises in the west.'); if (blendAt > .985) list.push('The same Moon, the same town, at the true distance.'); }
   } else if (S.temp > 1100) list.push(v.s < 60 ? 'Even a Sun this small is enough, because it is so close.' : 'Hot enough to melt rock.'); else if (S.temp > 100) list.push('Hotter than boiling water, everywhere on Earth.');
   const next = list.find(q => !said.includes(q)) ?? (list.includes(cur) ? cur : ''); if (next && next !== cur) said.push(next); if (next !== cur) { cur = next; $('#sub').textContent = next; } subT = now;
   $('#east').hidden = $('#west').hidden = mode !== 'moon';
@@ -107,7 +107,7 @@ $('#where').onclick = () => {
   const frame = now => { if (step !== 'truth') return; kf = Math.min(1, Math.max(0, (now - t0 - 500) / dur)) || (dur ? 0 : 1); const q = kf * kf * (3 - 2 * kf), w0 = Math.max(A4 * 1.1, h * 1.12 * k), w1 = Math.max(w0, (right - left) * 1.04, 2.3 * R * k), w = Math.exp(Math.log(w0) * (1 - q) + Math.log(w1) * q), y0 = h / 2 + (ey - h / 2) * q, u = w / box.width;
     const x0 = (A4 - w0) / 2 * (1 - q) + (left - (w1 - (right - left)) * .02) * q;
     svg.setAttribute('viewBox', `${x0} ${y0 - w / k / 2} ${w} ${w / k}`);
-    const tx = (x, y, t, anc = 'middle') => `<text x="${x}" y="${y}" text-anchor="${anc}" style="font-size:${15 * u}px">${t}</text>`;
+    const tx = (x, y, t, anc = 'middle') => `<text transform="translate(${x} ${y}) scale(${u})" text-anchor="${anc}" style="font-size:15px">${t}</text>`;
     svg.innerHTML = `<rect x="0" y="0" width="${A4}" height="${h}" fill="#fcfcf9"/><line x1="${ex}" y1="${ey}" x2="${mxr}" y2="${ey}" stroke="#ffc12e" stroke-width="${1.5 * u}" stroke-dasharray="${6 * u} ${6 * u}"/>
       <circle cx="${ex}" cy="${ey}" r="${Math.max(e, 2 * u)}" fill="#2743c9"/><circle cx="${bx}" cy="${by}" r="${Math.max(b.r / PW * A4, .5 * u)}" fill="none" stroke="#d9362b" stroke-width="${2 * u}"/>
       <circle cx="${mxr}" cy="${ey}" r="${Math.max(R, 2.5 * u)}" fill="${mode === 'moon' ? '#e9ecf4' : '#ffc12e'}"/>` + (kf >= 1 ? tx(Math.max(A4 / 2, 40 * u), h + 24 * u, source ? 'the diagram' : 'your page') + tx(Math.min(mxr, right - 30 * u), ey - Math.max(R, 3 * u) - 14 * u, `the ${other()}`) : '');
@@ -125,7 +125,7 @@ fetch('survey/gallery.json').then(r => r.ok ? r.json() : []).then(list => { gall
 function step_into(g) {
   const img = new Image(); img.onload = () => { const f = Math.min(PW / g.w, PH / g.h), box = { img, w: g.w * f, h: g.h * f }; box.x = (PW - box.w) / 2; box.y = (PH - box.h) / 2;
     const n = document.querySelector(`nav [data-mode=${g.kind}]`); if (mode !== g.kind) n.click(); const c = o => ({ x: box.x + o.x * f, y: box.y + o.y * f, r: o.r * f });
-    source = { box, title: 'Red circles: what this diagram says.', credit: lic(g) }; a = c(g.a); b = c(g.b); $('#gallery').hidden = true; show('draw'); ask(); paint(); $('#go').focus(); };
+    source = { box, title: `The red circles mark the Earth and the ${g.kind === 'sun' ? 'Sun' : 'Moon'}.`, credit: lic(g) }; a = c(g.a); b = c(g.b); $('#gallery').hidden = true; show('draw'); ask(); paint(); $('#go').focus(); };
   img.src = 'survey/' + g.file; }
 $('#open-gallery').onclick = () => { $('#gallery').hidden = false; $('#cards button')?.focus(); }; $('#close-gallery').onclick = () => { $('#gallery').hidden = true; $('#open-gallery').focus(); };
 addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#gallery').hidden) $('#close-gallery').click(); });
